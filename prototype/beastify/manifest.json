@@ -1,0 +1,33 @@
+{
+    "manifest_version": "3",
+    "name" : "beastify",
+    "version": "1.0",
+
+    "description" : "Adds a browser action icon to the toolbar and you can click the button to choose a best then the active tab'b content will be replaced witha  picture of the chosen beaast",
+
+    "icons":{
+        "48":"icons/icon.jpg"
+    },
+
+    "permissions":["activeTab","scripting"],
+    "browser_specific_settings":{
+        "gecko":{
+            "id": "beastify@mozilla.org",
+            "data_collection_permission":{
+                "required":["none"]
+            }
+        }
+    },
+
+    "action":{
+        "default_icon" : "icons/icon.jpg",
+        "default_title" : "Beastify",
+        "default_popup" : "choose.html"
+    },
+
+    "web_accessible_resources": [
+        {"resources" : ["beasts/*.jpg"],
+        "matches" : ["*://*/*"]
+        }
+        ]
+}
