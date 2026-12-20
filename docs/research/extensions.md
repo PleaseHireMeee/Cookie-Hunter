@@ -65,11 +65,15 @@ Let's understand this snippet of the manifest.
 
 - **`content_scripts`** is where we'll define which scripts should be loaded into webpages. This tells Firefox to load a script into webpages with URLs matching the patterns we specify. In our example, it will run the script called `borderify.js` on matching HTTP or HTTPS pages served from `mozilla.org` or any of its subdomains.
 
+### Our second Extension
+
+
 
 
 
 - [MDN – What are WebExtensions?](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/What_are_WebExtensions)
 - [MDN – Your First WebExtension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension)
+- [MDN- Your Second WebExtension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_second_WebExtension)
 - [MDN – Manifest File Format](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json)
 - [MDN – Content Scripts](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Content_scripts)
 - [MDN – Browser-specific Settings](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/browser_specific_settings)
